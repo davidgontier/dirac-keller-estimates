@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Keller estimates for Dirac operators: numerical code"
+type: software
+authors:
+  - family-names: Gontier
+    given-names: David
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/davidgontier/dirac-keller-estimates"
+preferred-citation:
+  type: article
+  title: "Keller and Lieb-Thirring estimates of the eigenvalues in the gap of Dirac operators"
+  authors:
+    - family-names: Dolbeault
+      given-names: Jean
+    - family-names: Gontier
+      given-names: David
+    - family-names: Pizzichillo
+      given-names: Fabio
+    - family-names: Van Den Bosch
+      given-names: Hanne
+  journal: "Revista Matemática Iberoamericana"
+  volume: 40
+  issue: 2
+  start: 649
+  end: 692
+  year: 2024
+  doi: 10.4171/RMI/1443
